@@ -1,0 +1,8 @@
+{
+  "name": "GlowCare Skincare",
+  "description": "Website E-Commerce Skincare modern dan sistem CRM terintegrasi untuk mengelola pelanggan, transaksi, stok produk, dan laporan bisnis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
